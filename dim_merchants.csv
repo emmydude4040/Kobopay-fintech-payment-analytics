@@ -1,0 +1,16 @@
+merchant_id,business_name,city,region,merchant_tier
+MCH-101,Iya Basira Supermarket,Lagos,South-West,Gold
+MCH-102,Wuse Electronics Hub,Abuja,North-Central,Gold
+MCH-103,PH Oilfield Supplies,Port Harcourt,South-South,Silver
+MCH-104,Kano Textile Mart,Kano,North-West,Gold
+MCH-105,Bodija Agro Stores,Ibadan,South-West,Starter
+MCH-106,Onitsha Main Market Ltd,Onitsha,South-East,Gold
+MCH-107,Lekki Pharmacy & Mart,Lagos,South-West,Silver
+MCH-108,Garki Fast Food,Abuja,North-Central,Starter
+MCH-109,Rumuola Motors,Port Harcourt,South-South,Silver
+MCH-110,Sabon Gari Provisions,Kano,North-West,Starter
+MCH-111,Dugbe Bookshop,Ibadan,South-West,Starter
+MCH-112,Yaba Tech Gadgets,Lagos,South-West,Gold
+MCH-113,Maitama Lounge,Abuja,North-Central,Silver
+MCH-114,Aba Leather Works,Aba,South-East,Silver
+MCH-115,Ikeja Computer Plaza,Lagos,South-West,Gold

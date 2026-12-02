@@ -1,0 +1,146 @@
+txn_id,txn_timestamp,merchant_id,channel,txn_type,amount_ngn,status,failure_reason
+KBP-90001,10/1/2026 0:00,MCH-102,POS Terminal,Cash Out,5000,Success,N/A
+KBP-90002,10/1/2026 4:00,MCH-102,Mobile App,Cash Out,75000,Pending,Awaiting Settlement
+KBP-90003,10/1/2026 8:00,MCH-107,POS Terminal,Bill Payment,120000,Reversed,Insufficient Funds
+KBP-90004,10/1/2026 12:00,MCH-110,POS Terminal,Merchant Pay,200000,Failed,Insufficient Funds
+KBP-90005,10/1/2026 16:00,MCH-110,USSD,Bill Payment,25000,Success,N/A
+KBP-90006,10/1/2026 20:00,MCH-109,Mobile App,Cash Out,15000,Reversed,Insufficient Funds
+KBP-90007,10/2/2026 0:00,MCH-102,POS Terminal,Airtime,50000,Success,N/A
+KBP-90008,10/2/2026 4:00,MCH-113,Bank Transfer,Merchant Pay,2500,Failed,Issuer Decline
+KBP-90009,10/2/2026 8:00,MCH-101,POS Terminal,Bill Payment,50000,Success,N/A
+KBP-90010,10/2/2026 12:00,MCH-104,USSD,Merchant Pay,200000,Failed,Issuer Decline
+KBP-90011,10/2/2026 16:00,MCH-111,Mobile App,Bill Payment,5000,Success,N/A
+KBP-90012,10/2/2026 20:00,MCH-102,POS Terminal,Merchant Pay,15000,Success,N/A
+KBP-90013,10/3/2026 0:00,MCH-108,USSD,Airtime,200000,Reversed,Network Timeout
+KBP-90014,10/3/2026 4:00,MCH-111,Bank Transfer,Transfer,15000,Reversed,NIP Switch Error
+KBP-90015,10/3/2026 8:00,MCH-109,POS Terminal,Bill Payment,15000,Success,N/A
+KBP-90016,10/3/2026 12:00,MCH-112,POS Terminal,Cash Out,10000,Success,N/A
+KBP-90017,10/3/2026 16:00,MCH-114,POS Terminal,Airtime,200000,Success,N/A
+KBP-90018,10/3/2026 20:00,MCH-107,Mobile App,Cash Out,15000,Pending,Awaiting Settlement
+KBP-90019,10/4/2026 0:00,MCH-113,USSD,Cash Out,50000,Success,N/A
+KBP-90020,10/4/2026 4:00,MCH-103,Mobile App,Bill Payment,2500,Failed,Network Timeout
+KBP-90021,10/4/2026 8:00,MCH-115,USSD,Transfer,120000,Success,N/A
+KBP-90022,10/4/2026 12:00,MCH-101,USSD,Cash Out,200000,Success,N/A
+KBP-90023,10/4/2026 16:00,MCH-102,USSD,Cash Out,25000,Reversed,Issuer Decline
+KBP-90024,10/4/2026 20:00,MCH-109,POS Terminal,Cash Out,15000,Pending,Awaiting Settlement
+KBP-90025,10/5/2026 0:00,MCH-113,USSD,Airtime,15000,Failed,Network Timeout
+KBP-90026,10/5/2026 4:00,MCH-103,POS Terminal,Bill Payment,120000,Success,N/A
+KBP-90027,10/5/2026 8:00,MCH-103,Bank Transfer,Cash Out,25000,Success,N/A
+KBP-90028,10/5/2026 12:00,MCH-109,Mobile App,Merchant Pay,200000,Success,N/A
+KBP-90029,10/5/2026 16:00,MCH-106,USSD,Transfer,120000,Success,N/A
+KBP-90030,10/5/2026 20:00,MCH-115,USSD,Bill Payment,75000,Success,N/A
+KBP-90031,10/6/2026 0:00,MCH-104,POS Terminal,Cash Out,25000,Failed,Issuer Decline
+KBP-90032,10/6/2026 4:00,MCH-112,Bank Transfer,Bill Payment,10000,Success,N/A
+KBP-90033,10/6/2026 8:00,MCH-111,Mobile App,Bill Payment,120000,Success,N/A
+KBP-90034,10/6/2026 12:00,MCH-105,Mobile App,Bill Payment,10000,Success,N/A
+KBP-90035,10/6/2026 16:00,MCH-108,POS Terminal,Cash Out,120000,Reversed,Issuer Decline
+KBP-90036,10/6/2026 20:00,MCH-104,USSD,Merchant Pay,2500,Pending,Awaiting Settlement
+KBP-90037,10/7/2026 0:00,MCH-104,Mobile App,Bill Payment,25000,Success,N/A
+KBP-90038,10/7/2026 4:00,MCH-105,USSD,Bill Payment,5000,Success,N/A
+KBP-90039,10/7/2026 8:00,MCH-102,POS Terminal,Merchant Pay,200000,Reversed,Insufficient Funds
+KBP-90040,10/7/2026 12:00,MCH-112,POS Terminal,Merchant Pay,15000,Success,N/A
+KBP-90041,10/7/2026 16:00,MCH-109,POS Terminal,Bill Payment,5000,Success,N/A
+KBP-90042,10/7/2026 20:00,MCH-101,POS Terminal,Bill Payment,200000,Success,N/A
+KBP-90043,10/8/2026 0:00,MCH-110,Bank Transfer,Merchant Pay,25000,Success,N/A
+KBP-90044,10/8/2026 4:00,MCH-113,USSD,Cash Out,15000,Pending,Awaiting Settlement
+KBP-90045,10/8/2026 8:00,MCH-105,POS Terminal,Transfer,10000,Success,N/A
+KBP-90046,10/8/2026 12:00,MCH-104,USSD,Merchant Pay,15000,Success,N/A
+KBP-90047,10/8/2026 16:00,MCH-102,Mobile App,Transfer,15000,Success,N/A
+KBP-90048,10/8/2026 20:00,MCH-111,Mobile App,Airtime,120000,Success,N/A
+KBP-90049,10/9/2026 0:00,MCH-103,USSD,Bill Payment,25000,Pending,Awaiting Settlement
+KBP-90050,10/9/2026 4:00,MCH-106,POS Terminal,Airtime,200000,Failed,Network Timeout
+KBP-90051,10/9/2026 8:00,MCH-109,POS Terminal,Cash Out,75000,Success,N/A
+KBP-90052,10/9/2026 12:00,MCH-106,POS Terminal,Airtime,15000,Failed,Issuer Decline
+KBP-90053,10/9/2026 16:00,MCH-114,POS Terminal,Transfer,120000,Success,N/A
+KBP-90054,10/9/2026 20:00,MCH-110,Mobile App,Bill Payment,75000,Pending,Awaiting Settlement
+KBP-90055,10/10/2026 0:00,MCH-106,USSD,Bill Payment,50000,Success,N/A
+KBP-90056,10/10/2026 4:00,MCH-106,USSD,Merchant Pay,75000,Success,N/A
+KBP-90057,10/10/2026 8:00,MCH-109,POS Terminal,Transfer,10000,Pending,Awaiting Settlement
+KBP-90058,10/10/2026 12:00,MCH-104,Bank Transfer,Merchant Pay,10000,Reversed,Network Timeout
+KBP-90059,10/10/2026 16:00,MCH-109,Mobile App,Bill Payment,5000,Success,N/A
+KBP-90060,10/10/2026 20:00,MCH-111,POS Terminal,Airtime,15000,Success,N/A
+KBP-90061,10/11/2026 0:00,MCH-108,Mobile App,Transfer,15000,Reversed,Insufficient Funds
+KBP-90062,10/11/2026 4:00,MCH-106,Mobile App,Bill Payment,15000,Success,N/A
+KBP-90063,10/11/2026 8:00,MCH-115,Mobile App,Merchant Pay,25000,Reversed,Issuer Decline
+KBP-90064,10/11/2026 12:00,MCH-108,Bank Transfer,Bill Payment,50000,Reversed,NIP Switch Error
+KBP-90065,10/11/2026 16:00,MCH-112,Mobile App,Transfer,50000,Pending,Awaiting Settlement
+KBP-90066,10/11/2026 20:00,MCH-102,POS Terminal,Airtime,200000,Success,N/A
+KBP-90067,10/12/2026 0:00,MCH-110,USSD,Merchant Pay,15000,Pending,Awaiting Settlement
+KBP-90068,10/12/2026 4:00,MCH-105,POS Terminal,Bill Payment,75000,Failed,Issuer Decline
+KBP-90069,10/12/2026 8:00,MCH-112,Mobile App,Airtime,200000,Success,N/A
+KBP-90070,10/12/2026 12:00,MCH-112,Bank Transfer,Bill Payment,120000,Success,N/A
+KBP-90071,10/12/2026 16:00,MCH-103,Bank Transfer,Airtime,50000,Failed,Insufficient Funds
+KBP-90072,10/12/2026 20:00,MCH-110,Bank Transfer,Airtime,120000,Success,N/A
+KBP-90073,10/13/2026 0:00,MCH-104,USSD,Merchant Pay,25000,Success,N/A
+KBP-90074,10/13/2026 4:00,MCH-108,POS Terminal,Cash Out,25000,Success,N/A
+KBP-90075,10/13/2026 8:00,MCH-107,Bank Transfer,Merchant Pay,25000,Failed,Issuer Decline
+KBP-90076,10/13/2026 12:00,MCH-110,Bank Transfer,Bill Payment,120000,Success,N/A
+KBP-90077,10/13/2026 16:00,MCH-104,Mobile App,Merchant Pay,15000,Success,N/A
+KBP-90078,10/13/2026 20:00,MCH-109,Mobile App,Merchant Pay,10000,Failed,Issuer Decline
+KBP-90079,10/14/2026 0:00,MCH-109,USSD,Transfer,15000,Reversed,NIP Switch Error
+KBP-90080,10/14/2026 4:00,MCH-104,Bank Transfer,Cash Out,10000,Success,N/A
+KBP-90081,10/14/2026 8:00,MCH-112,Mobile App,Bill Payment,15000,Failed,Issuer Decline
+KBP-90082,10/14/2026 12:00,MCH-106,POS Terminal,Bill Payment,50000,Pending,Awaiting Settlement
+KBP-90083,10/14/2026 16:00,MCH-113,Bank Transfer,Airtime,75000,Pending,Awaiting Settlement
+KBP-90084,10/14/2026 20:00,MCH-106,Mobile App,Airtime,75000,Success,N/A
+KBP-90085,10/15/2026 0:00,MCH-113,USSD,Merchant Pay,50000,Success,N/A
+KBP-90086,10/15/2026 4:00,MCH-105,POS Terminal,Airtime,50000,Success,N/A
+KBP-90087,10/15/2026 8:00,MCH-110,USSD,Merchant Pay,5000,Reversed,Network Timeout
+KBP-90088,10/15/2026 12:00,MCH-110,USSD,Cash Out,120000,Pending,Awaiting Settlement
+KBP-90089,10/15/2026 16:00,MCH-110,Mobile App,Transfer,25000,Success,N/A
+KBP-90090,10/15/2026 20:00,MCH-106,Mobile App,Cash Out,120000,Pending,Awaiting Settlement
+KBP-90091,10/16/2026 0:00,MCH-102,POS Terminal,Transfer,25000,Success,N/A
+KBP-90092,10/16/2026 4:00,MCH-112,USSD,Airtime,50000,Success,N/A
+KBP-90093,10/16/2026 8:00,MCH-104,Mobile App,Bill Payment,5000,Reversed,Insufficient Funds
+KBP-90094,10/16/2026 12:00,MCH-107,Mobile App,Transfer,75000,Failed,Network Timeout
+KBP-90095,10/16/2026 16:00,MCH-114,Mobile App,Transfer,10000,Success,N/A
+KBP-90096,10/16/2026 20:00,MCH-114,USSD,Cash Out,75000,Success,N/A
+KBP-90097,10/17/2026 0:00,MCH-107,Mobile App,Merchant Pay,15000,Success,N/A
+KBP-90098,10/17/2026 4:00,MCH-111,Mobile App,Transfer,200000,Success,N/A
+KBP-90099,10/17/2026 8:00,MCH-105,Bank Transfer,Cash Out,5000,Success,N/A
+KBP-90100,10/17/2026 12:00,MCH-114,Mobile App,Transfer,120000,Failed,Network Timeout
+KBP-90101,10/17/2026 16:00,MCH-109,Mobile App,Transfer,25000,Success,N/A
+KBP-90102,10/17/2026 20:00,MCH-104,USSD,Merchant Pay,5000,Reversed,NIP Switch Error
+KBP-90103,10/18/2026 0:00,MCH-109,Mobile App,Merchant Pay,200000,Success,N/A
+KBP-90104,10/18/2026 4:00,MCH-109,Mobile App,Cash Out,25000,Reversed,Issuer Decline
+KBP-90105,10/18/2026 8:00,MCH-110,Bank Transfer,Merchant Pay,2500,Pending,Awaiting Settlement
+KBP-90106,10/18/2026 12:00,MCH-109,POS Terminal,Airtime,25000,Success,N/A
+KBP-90107,10/18/2026 16:00,MCH-110,Mobile App,Transfer,10000,Pending,Awaiting Settlement
+KBP-90108,10/18/2026 20:00,MCH-104,USSD,Bill Payment,50000,Success,N/A
+KBP-90109,10/19/2026 0:00,MCH-114,USSD,Merchant Pay,200000,Success,N/A
+KBP-90110,10/19/2026 4:00,MCH-113,Mobile App,Cash Out,5000,Success,N/A
+KBP-90111,10/19/2026 8:00,MCH-112,POS Terminal,Transfer,200000,Reversed,Issuer Decline
+KBP-90112,10/19/2026 12:00,MCH-101,Mobile App,Merchant Pay,25000,Reversed,Issuer Decline
+KBP-90113,10/19/2026 16:00,MCH-106,POS Terminal,Airtime,75000,Reversed,Issuer Decline
+KBP-90114,10/19/2026 20:00,MCH-111,Bank Transfer,Merchant Pay,25000,Success,N/A
+KBP-90115,10/20/2026 0:00,MCH-103,POS Terminal,Merchant Pay,15000,Pending,Awaiting Settlement
+KBP-90116,10/20/2026 4:00,MCH-114,POS Terminal,Airtime,5000,Pending,Awaiting Settlement
+KBP-90117,10/20/2026 8:00,MCH-103,USSD,Cash Out,25000,Reversed,Network Timeout
+KBP-90118,10/20/2026 12:00,MCH-115,Mobile App,Bill Payment,25000,Reversed,NIP Switch Error
+KBP-90119,10/20/2026 16:00,MCH-103,POS Terminal,Transfer,25000,Failed,NIP Switch Error
+KBP-90120,10/20/2026 20:00,MCH-109,Mobile App,Airtime,10000,Reversed,Issuer Decline
+KBP-90121,10/21/2026 0:00,MCH-115,Bank Transfer,Merchant Pay,15000,Success,N/A
+KBP-90122,10/21/2026 4:00,MCH-115,POS Terminal,Bill Payment,5000,Success,N/A
+KBP-90123,10/21/2026 8:00,MCH-106,Bank Transfer,Transfer,120000,Pending,Awaiting Settlement
+KBP-90124,10/21/2026 12:00,MCH-115,Mobile App,Bill Payment,25000,Failed,Network Timeout
+KBP-90125,10/21/2026 16:00,MCH-115,USSD,Airtime,2500,Success,N/A
+KBP-90126,10/21/2026 20:00,MCH-112,USSD,Airtime,75000,Failed,Issuer Decline
+KBP-90127,10/22/2026 0:00,MCH-105,POS Terminal,Airtime,120000,Success,N/A
+KBP-90128,10/22/2026 4:00,MCH-106,USSD,Transfer,25000,Reversed,Network Timeout
+KBP-90129,10/22/2026 8:00,MCH-107,Mobile App,Cash Out,2500,Success,N/A
+KBP-90130,10/22/2026 12:00,MCH-111,POS Terminal,Cash Out,120000,Reversed,Insufficient Funds
+KBP-90131,10/22/2026 16:00,MCH-115,Bank Transfer,Bill Payment,10000,Pending,Awaiting Settlement
+KBP-90132,10/22/2026 20:00,MCH-105,Mobile App,Airtime,120000,Success,N/A
+KBP-90133,10/23/2026 0:00,MCH-109,Mobile App,Merchant Pay,120000,Reversed,NIP Switch Error
+KBP-90134,10/23/2026 4:00,MCH-109,Bank Transfer,Airtime,75000,Success,N/A
+KBP-90135,10/23/2026 8:00,MCH-102,Mobile App,Transfer,50000,Failed,NIP Switch Error
+KBP-90136,10/23/2026 12:00,MCH-114,USSD,Bill Payment,10000,Success,N/A
+KBP-90137,10/23/2026 16:00,MCH-115,POS Terminal,Transfer,200000,Reversed,Insufficient Funds
+KBP-90138,10/23/2026 20:00,MCH-106,Mobile App,Merchant Pay,75000,Success,N/A
+KBP-90139,10/24/2026 0:00,MCH-108,Mobile App,Transfer,5000,Pending,Awaiting Settlement
+KBP-90140,10/24/2026 4:00,MCH-103,USSD,Transfer,5000,Success,N/A
+KBP-90141,10/24/2026 8:00,MCH-101,POS Terminal,Merchant Pay,10000,Success,N/A
+KBP-90142,10/24/2026 12:00,MCH-113,USSD,Bill Payment,2500,Success,N/A
+KBP-90143,10/24/2026 16:00,MCH-102,Mobile App,Transfer,10000,Success,N/A
+KBP-90144,10/24/2026 20:00,MCH-110,USSD,Cash Out,10000,Success,N/A
+KBP-90145,10/25/2026 0:00,MCH-104,USSD,Bill Payment,200000,Reversed,Insufficient Funds
